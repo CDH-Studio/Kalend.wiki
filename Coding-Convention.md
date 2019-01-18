@@ -7,9 +7,9 @@ This document serves as the basic standards for source code in the JavaScript pr
 ## References
 ***
 
-* 2.1 Use const for all of your references; avoid using var. eslint: prefer-const, no-const-assign
+  - [2.1](#references--prefer-const) Use `const` for all of your references; avoid using `var`. eslint: [`prefer-const`](https://eslint.org/docs/rules/prefer-const.html), [`no-const-assign`](https://eslint.org/docs/rules/no-const-assign.html)
 
-> Why? This ensures that you can’t reassign your references, which can lead to bugs and difficult to comprehend code.
+    > Why? This ensures that you can’t reassign your references, which can lead to bugs and difficult to comprehend code.
 
     ```javascript
     // bad
