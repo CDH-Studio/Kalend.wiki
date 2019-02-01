@@ -1,5 +1,5 @@
 # Sprint 1 
-## GOAL 
+## GOALS 
 * **Learn basics for the frameworks used during this work term**
 * **Initialize the simple react-native application **
 * AWS integration (database) 
@@ -13,4 +13,4 @@
 * Finished sprint on Wednesday
 * Added a lot of tickets, creating subtasks wasn't a good option
 
-## Sprint 2
+# Sprint 2
