@@ -1,7 +1,7 @@
 # Sprint 1 
 ## GOALS 
 * **Learn basics for the frameworks used during this work term**
-* **Initialize the simple react-native application **
+* **Initialize the simple react-native application**
 * AWS integration (database) 
 * Have a Python server connected
 * **Have node.js servers connected**
