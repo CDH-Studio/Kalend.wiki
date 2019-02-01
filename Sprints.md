@@ -1,4 +1,5 @@
-## Sprint 1 
+# Sprint 1 
+## GOAL 
 * **Learn basics for the frameworks used during this work term**
 * **Initialize the simple react-native application **
 * AWS integration (database) 
