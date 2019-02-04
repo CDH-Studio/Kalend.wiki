@@ -2,6 +2,7 @@
 
 ## React-Native
 
+1.
 If ever you receive an error similar to this when trying to run the application (aka react-native start or react-native run-android)
 ```
 Error: ENOSPC: System limit for number of file watchers reached, watch '/home/ben/code/Kalend/android/app/build/generated/res'
@@ -17,3 +18,6 @@ All you need to do is run this command
 ```
 echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
 ```
+
+2.
+If you have an error with DEVELOPER ERROR in red when signing in with Google, your system must have the same keystore file as the debug one located on the github.
