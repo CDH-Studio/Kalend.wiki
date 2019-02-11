@@ -21,4 +21,4 @@ BUILD FAILED in 1m 27s
 111 actionable tasks: 4 executed, 107 up-to-date
 ```
 
-follow this answer https://stackoverflow.com/questions/12893995/how-to-check-certificate-name-and-alias-in-keystore-files.
+follow this answer https://stackoverflow.com/questions/14606837/cannot-recover-key.
