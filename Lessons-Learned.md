@@ -1,0 +1,3 @@
+# CircleCI CLI
+
+If you want to test your CircleCI .yaml configuration file, you can use the [CircleCI CLI](https://circleci.com/docs/2.0/local-cli/) to see if your config file is well formatted, but if you want to run the test locally on your machine, it doesn't work if you are on windows. The docker image does not work on windows...
