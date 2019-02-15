@@ -14,3 +14,17 @@
 * Added a lot of tickets, creating subtasks wasn't a good option
 
 # Sprint 2
+## GOALS
+* **OCR integrated with Google Calendar**
+* **Initial Setup screens (Add School Schedule, Add Fixed Events, Camera Roll)**
+* **Have a Python server connected**
+* AWS integration (database) 
+
+## Sprint Retrospective
+* Thought the Add Fixed Event screen would take less time (Datepicker was challenging)
+* Setup for the version took more time than expected in CircleCI
+* Should tackle AWS at the beginning of the sprint
+* Should do more research on OCR technologies before implementation
+* Should have done iOS testing in the first sprint
+* Should take less tickets for screens for this sprint
+* Tutorials screen were easy to implement with React Native App Intro Sliders
