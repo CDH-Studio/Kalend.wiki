@@ -28,3 +28,10 @@
 * Should have done iOS testing in the first sprint
 * Should take less tickets for screens for this sprint
 * Tutorials screen were easy to implement with React Native App Intro Sliders
+
+# Sprint 3
+## GOALS
+* Finish implementing OCR feature/Add School Schedule
+* Add Fixed Events
+* Basic logic of Non-Fixed Events
+* Being able to make calls to the server
