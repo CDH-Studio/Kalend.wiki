@@ -31,7 +31,15 @@
 
 # Sprint 3
 ## GOALS
-* Finish implementing OCR feature/Add School Schedule
-* Add Fixed Events
+* ** Finish implementing OCR feature/Add School Schedule**
+* ** Add Fixed Events**
 * Basic logic of Non-Fixed Events
-* Being able to make calls to the server
+* **Being able to make calls to the server**
+* **Implement flow of the app with React Navigation**
+
+## Sprint Retrospective
+* Should make sure the app is responsive on every device
+* Showing components only on specific screens was easy to implement
+* Flow of the app was easy to make with React Navigation
+* Before adding tickets from the backlog, clean up the existing code
+* Bug with React Native Paper fixed by the creators (brought up in [Issue #851](https://github.com/callstack/react-native-paper/issues/851)
