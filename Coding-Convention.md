@@ -1,8 +1,21 @@
+## Imports organisation
+First imports should be react related, then our own components/variables/imports.
+
+## Commenting
+Every component should be commented, including every function that has been newly created.
+
+## Order of a component
+1. _constructor_
+2. _life cycle functions_
+3. _custom functions_
+4. _render function_
+5. _export of component_
+
+There should be a maximum of one component property per line.
+
 # Introduction 
 
 This document serves as the basic standards for source code in the JavaScript programming language. 
-
-
 
 ## References
 ***
