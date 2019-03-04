@@ -42,7 +42,7 @@
 * Showing components only on specific screens was easy to implement
 * Flow of the app was easy to make with React Navigation
 * Before adding tickets from the backlog, clean up the existing code
-* Bug with React Native Paper fixed by the creators (brought up in [Issue #851](https://github.com/callstack/react-native-paper/issues/851)
+* Bug with React Native Paper fixed by the creators (brought up in [Issue #851](https://github.com/callstack/react-native-paper/issues/851))
 
 # Sprint 4
 ## GOALS
