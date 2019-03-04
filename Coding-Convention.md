@@ -13,6 +13,8 @@ Every component should be commented, including every function that has been newl
 
 There should be a maximum of one component property per line.
 
+***
+
 # Introduction 
 
 This document serves as the basic standards for source code in the JavaScript programming language. 
