@@ -1,5 +1,5 @@
 ## Imports organisation
-First imports should be react related, then our own components/variables/imports.
+First imports should be react related, then our own components/variables/imports. Preferably in alphabetical order.
 
 ## Commenting
 Every component should be commented, including every function that has been newly created.
