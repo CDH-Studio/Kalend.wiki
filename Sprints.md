@@ -46,8 +46,13 @@
 
 # Sprint 4
 ## GOALS
-* Clean up the code for finished screens
+* **Clean up the code for finished screens**
 * Finish implementing Non-Fixed Events
 * Finish implementing Review Events
 * Finish implementing Basic User Information
 * Finish implementing Schedule Selection
+
+## Sprint Retrospective
+* Field validation was easy to implement
+* Should create coding conventions to follow earlier
+* Should do more research on the flow of the app
