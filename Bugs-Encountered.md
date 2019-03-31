@@ -1,5 +1,3 @@
-# Bugs
-
 ## React-Native
 
 1. If ever you receive an error similar to this when trying to run the application (aka react-native start or react-native run-android)
