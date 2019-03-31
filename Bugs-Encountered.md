@@ -19,3 +19,15 @@ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo s
 ```
 
 2. If you have an error with DEVELOPER ERROR in red when signing in with Google, your system must have the same keystore file as the debug one located on the github.
+
+## If Jest testing isn't working, do these steps:
+1. npm i -D babel-core@bridge
+
+2. Change .babelrc to babel.config.js
+
+3. Overwrite the babel.config.js content with this:
+```
+module.exports = {
+	presets: ['module:metro-react-native-babel-preset']
+};
+```
