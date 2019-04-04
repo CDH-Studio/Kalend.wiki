@@ -56,3 +56,15 @@
 * Field validation was easy to implement
 * Should create coding conventions to follow earlier
 * Should do more research on the flow of the app
+
+# Sprint 5
+## GOALS
+* **Create and generate a schedule**
+* **See** and modify it **in the Dashboard**
+* Compare schedules between users
+* **Fix bugs in debug and release**
+
+## Sprint Retrospective
+* A lot of bugs were fixed
+* Should test each Pull Request more thoroughly
+* Should make sure that there's no bugs before moving to another feature
