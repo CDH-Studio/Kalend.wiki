@@ -6,6 +6,6 @@ Looking to contribute to the Kalend project? Please see the coding convention [p
 
 * If you want more information about our sprints, you can view them [here](https://github.com/CDH-Studio/Kalend/wiki/Sprints).
 
-* If you are wondering about the list of React Native modules, you can view them [here](https://github.com/CDH-Studio/Kalend/wiki/React-Native-Modules)
+* If you are wondering about the list of React Native modules, you can view them [here](https://github.com/CDH-Studio/Kalend/wiki/Modules)
 
 * Throughout our CO-OP internship, we learned some things with our project development, and you can view them [here](https://github.com/CDH-Studio/Kalend/wiki/Lessons-Learned)
