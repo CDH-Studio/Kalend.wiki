@@ -1,30 +1,49 @@
-* React Native Vector Icons
-  * https://github.com/oblador/react-native-vector-icons
-* React Native Paper
-  * https://github.com/callstack/react-native-paper
-* React Native Google SignIn
-  * https://github.com/react-native-community/react-native-google-signin
-* React Native Linear Gradient
-  * https://github.com/react-native-community/react-native-linear-gradient
-* React Navigation
-  * https://reactnavigation.org/en/
-* React Native Datepicker
-  * https://github.com/xgfe/react-native-datepicker
-* React Native App Intro Sliders
-  * https://github.com/Jacse/react-native-app-intro-slider
-* React Native Numeric Input
-  * https://www.npmjs.com/package/react-native-numeric-input
-* Jest
-  * https://jestjs.io/docs/en/tutorial-react-native
-* React Native Camera
-  * https://github.com/react-native-community/react-native-camera
-* React Native Firebase
-  * https://rnfirebase.io/
-* React Native Simple Radio Button
-  * https://www.npmjs.com/package/react-native-simple-radio-button
-* Redux
-  * https://redux.js.org/
-* Redux Persist
-  * https://github.com/rt2zz/redux-persist
-* React Native iPhone X Helper
-  * https://github.com/ptelad/react-native-iphone-x-helper
+### React-Native related module
+* [lottie-react-native](https://github.com/react-native-community/lottie-react-native)
+  * View Adobe After Effects animations in React Native
+* [react-native-app-intro-slider](https://github.com/Jacse/react-native-app-intro-slider)
+  * Easily create an introduction slider/swiper
+* [react-native-calendars](https://github.com/wix/react-native-calendars)
+  * Calendar/Agenda component
+* [react-native-camera](https://github.com/react-native-community/react-native-camera)
+  * Incorporate a camera view
+* [react-native-datepicker](https://github.com/xgfe/react-native-datepicker)
+  * Datepicker component for time and for date selection
+* [react-native-firebase](https://rnfirebase.io/)
+  * React-Native implemention of firebase, used for remote config, notifications, analytics, crashlytics, and performance analytics
+* [react-native-google-signin](https://github.com/react-native-community/react-native-google-signin)
+  * Google SignIn used to get permissions of a Google account
+* [react-native-iphone-x-helper](https://github.com/ptelad/react-native-iphone-x-helper)
+  * Gives you a better implementation of the status bar height and allows you to know if the phone is and iPhone X
+* [react-native-linear-gradient](https://github.com/react-native-community/react-native-linear-gradient)
+  * Easily create gradient in React-Native
+* [react-native-modal](https://github.com/react-native-community/react-native-modal)
+  * A better implementation of the modal built-in React-Native
+* [react-native-numeric-input](https://www.npmjs.com/package/react-native-numeric-input)
+  * Duration picker for React-Native
+* [react-native-paper](https://github.com/callstack/react-native-paper)
+  * Material design components
+* [react-native-popover-view](https://github.com/steffeydev/react-native-popover-view)
+  * Popover views used for the tutorial
+* [react-native-progress](https://github.com/oblador/react-native-progress)
+  * Custom progress indicators and spinners
+* [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
+  * Vector icons, which includes many icons
+* [react-navigation](https://reactnavigation.org/en/)
+  * Defines the navigation in the React-Native app
+* [rn-viewpager](https://github.com/zbtang/React-Native-ViewPager)
+  * Allows you to create tab/slider views
+
+### Non React-Native related module
+* [jest](https://jestjs.io/en/)
+  * JavaScript testing framework 
+* [moment](http://momentjs.com)
+  * Parse, validate, manipulate, and display dates and times in JavaScript
+* [moment-range](https://github.com/rotaready/moment-range)
+  * Fancy date ranges for Moment.js
+* [number-to-words](https://github.com/marlun78/number-to-words)
+  * Converts a number to words, used for ordinal numbers
+* [redux](https://redux.js.org/)
+  * State container for JavaScript apps
+* [redux-persist](https://github.com/rt2zz/redux-persist)
+  * Persist and rehydrate a redux store, saves the redux store when closing the app
