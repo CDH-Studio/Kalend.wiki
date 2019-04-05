@@ -4,4 +4,5 @@
 4. git remote add origin https://github.com/MarieEveLegault/react-native-calendar-kalend.git
 5. git add *
 6. git commit -m"..."
-7. git push -u origin master
+7. git pull origin master --allow-unrelated-histories
+8. git push -u origin master
