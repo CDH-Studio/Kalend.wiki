@@ -29,6 +29,7 @@
   * Popover views used for the tutorial
 * [react-native-progress](https://github.com/oblador/react-native-progress)
   * Custom progress indicators and spinners
+* [react-native-restart]()
 * [react-native-safari-view](https://github.com/naoufal/react-native-safari-view)
   * Custom Safari view inside the app (only on iOS)
 * [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
