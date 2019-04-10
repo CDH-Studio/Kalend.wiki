@@ -7,6 +7,8 @@
   * Calendar/Agenda component
 * [react-native-camera](https://github.com/react-native-community/react-native-camera)
   * Incorporate a camera view
+* [react-native-custom-tabs](https://github.com/droibit/react-native-custom-tabs)
+  * Custom Google Chrome view inside the app (does not redirect the user to the chrome browser)
 * [react-native-datepicker](https://github.com/xgfe/react-native-datepicker)
   * Datepicker component for time and for date selection
 * [react-native-firebase](https://rnfirebase.io/)
@@ -27,6 +29,8 @@
   * Popover views used for the tutorial
 * [react-native-progress](https://github.com/oblador/react-native-progress)
   * Custom progress indicators and spinners
+* [react-native-safari-view](https://github.com/naoufal/react-native-safari-view)
+  * Custom Safari view inside the app (only on iOS)
 * [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
   * Vector icons, which includes many icons
 * [react-navigation](https://reactnavigation.org/en/)
