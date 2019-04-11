@@ -46,6 +46,8 @@
   * Parse, validate, manipulate, and display dates and times in JavaScript
 * [moment-range](https://github.com/rotaready/moment-range)
   * Fancy date ranges for Moment.js
+* [moment-round] (https://github.com/WebDevTmas/moment-round)
+  * Rounds up the moment.js times
 * [number-to-words](https://github.com/marlun78/number-to-words)
   * Converts a number to words, used for ordinal numbers
 * [redux](https://redux.js.org/)
