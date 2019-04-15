@@ -68,3 +68,17 @@
 * A lot of bugs were fixed
 * Should test each Pull Request more thoroughly
 * Should make sure that there's no bugs before moving to another feature
+
+# Sprint 6
+## GOALS
+* Edit/Delete events from the Dashboard
+* **Compare Schedule between users**
+* **Translate the app in French**
+* Convert the app to Moment.js
+* Have an AI model
+* Have a bug free app
+
+## Sprint Retrospective
+* Easy implementation of bilingual app
+* Compare schedule feature was easy and fast to implement
+* Should integrate Moment.js sooner
