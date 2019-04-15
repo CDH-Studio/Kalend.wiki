@@ -74,7 +74,7 @@
 * Edit/Delete events from the Dashboard
 * **Compare Schedule between users**
 * **Translate the app in French**
-* Convert the app to Moment.js
+* **Convert the app to Moment.js**
 * Have an AI model
 * Have a bug free app
 
