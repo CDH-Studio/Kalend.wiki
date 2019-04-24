@@ -14,7 +14,7 @@
 * [react-native-extra-dimensions-android](https://github.com/Sunhat/react-native-extra-dimensions-android)
   * Fixed some issues on Samsung devices regarding the height of the phone
 * [react-native-firebase](https://rnfirebase.io/)
-  * React-Native implemention of firebase, used for remote config, notifications, analytics, crashlytics, and performance analytics
+  * React-Native implementation of firebase, used for remote config, notifications, analytics, crashlytics, and performance analytics
 * [react-native-google-signin](https://github.com/react-native-community/react-native-google-signin)
   * Google SignIn used to get permissions of a Google account
 * [react-native-iphone-x-helper](https://github.com/ptelad/react-native-iphone-x-helper)
