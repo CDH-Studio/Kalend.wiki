@@ -15,8 +15,6 @@
   * Fixed some issues on Samsung devices regarding the height of the phone
 * [react-native-firebase](https://rnfirebase.io/)
   * React-Native implemention of firebase, used for remote config, notifications, analytics, crashlytics, and performance analytics
-* [react-native-fs](https://github.com/itinance/react-native-fs)
-  * Grab the BASE64 representation of an asset from a phone in React Native
 * [react-native-google-signin](https://github.com/react-native-community/react-native-google-signin)
   * Google SignIn used to get permissions of a Google account
 * [react-native-iphone-x-helper](https://github.com/ptelad/react-native-iphone-x-helper)
@@ -43,6 +41,8 @@
   * Defines the navigation in the React-Native app
 * [react-navigation-material-bottom-tabs](https://github.com/react-navigation/react-navigation-material-bottom-tabs#readme)
   * Creates a material design bottom navigation integratable with react navigation
+* [rn-fetch-blob](https://github.com/joltup/rn-fetch-blob)
+  * Grab the BASE64 representation of an asset from a phone in React Native
 * [rn-viewpager](https://github.com/zbtang/React-Native-ViewPager)
   * Allows you to create tab/slider views
 
